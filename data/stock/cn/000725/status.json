@@ -9,24 +9,24 @@
       "total_records": 51323
     },
     "5m": {
-      "last_fetch_time": "2026-11-28T11:46:43.477416+08:00",
-      "last_data_time": "2026-11-27T14:55:00+08:00",
-      "total_records": 13986
+      "last_fetch_time": "2026-11-29T10:53:53.920456+08:00",
+      "last_data_time": "2026-11-27T15:00:00+08:00",
+      "total_records": 13987
     },
     "15m": {
-      "last_fetch_time": "2026-11-28T11:46:45.922590+08:00",
-      "last_data_time": "2026-11-27T14:45:00+08:00",
-      "total_records": 4605
+      "last_fetch_time": "2026-11-29T10:53:55.274321+08:00",
+      "last_data_time": "2026-11-27T15:00:00+08:00",
+      "total_records": 4606
     },
     "30m": {
-      "last_fetch_time": "2026-11-28T11:46:48.286892+08:00",
-      "last_data_time": "2026-11-27T14:30:00+08:00",
-      "total_records": 2325
+      "last_fetch_time": "2026-11-29T10:53:56.439115+08:00",
+      "last_data_time": "2026-11-27T15:00:00+08:00",
+      "total_records": 2326
     },
     "60m": {
-      "last_fetch_time": "2026-11-28T11:46:50.720315+08:00",
-      "last_data_time": "2026-11-27T14:30:00+08:00",
-      "total_records": 5307
+      "last_fetch_time": "2026-11-29T10:53:57.579061+08:00",
+      "last_data_time": "2026-11-27T15:00:00+08:00",
+      "total_records": 5308
     },
     "1d": {
       "last_fetch_time": "2026-11-28T11:46:51.922349+08:00",
