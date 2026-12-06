@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:28:00.372698+08:00",
+  "generated_at": "2026-12-06T11:04:23.888033+08:00",
   "items": [
     {
       "type": "stock",
@@ -18,19 +18,19 @@
           "total_records": 14282
         },
         "15m": {
-          "last_fetch_time": "2026-12-05T11:27:26.011298+08:00",
-          "last_data_time": "2026-12-04T14:45:00+08:00",
-          "total_records": 4698
+          "last_fetch_time": "2026-12-06T11:03:41.619158+08:00",
+          "last_data_time": "2026-12-04T15:00:00+08:00",
+          "total_records": 4699
         },
         "30m": {
-          "last_fetch_time": "2026-12-05T11:27:28.583043+08:00",
-          "last_data_time": "2026-12-04T14:30:00+08:00",
-          "total_records": 2372
+          "last_fetch_time": "2026-12-06T11:03:43.598906+08:00",
+          "last_data_time": "2026-12-04T15:00:00+08:00",
+          "total_records": 2373
         },
         "60m": {
-          "last_fetch_time": "2026-12-05T11:27:31.193754+08:00",
-          "last_data_time": "2026-12-04T14:30:00+08:00",
-          "total_records": 5336
+          "last_fetch_time": "2026-12-06T11:03:45.712859+08:00",
+          "last_data_time": "2026-12-04T15:00:00+08:00",
+          "total_records": 5337
         },
         "1d": {
           "last_fetch_time": "2026-12-04T18:57:59.717535+08:00",
@@ -39,8 +39,8 @@
         }
       },
       "period_count": 6,
-      "total_records": 86040,
-      "latest_fetch_time": "2026-12-05T11:27:31.193754+08:00",
+      "total_records": 86043,
+      "latest_fetch_time": "2026-12-06T11:03:45.712859+08:00",
       "latest_data_time": "2026-12-04T15:00:00+08:00",
       "status": "fresh"
     },
@@ -94,9 +94,9 @@
       "name": "小米集团－Ｗ",
       "periods": {
         "1m": {
-          "last_fetch_time": "2026-12-05T11:27:34.296164+08:00",
-          "last_data_time": "2026-12-04T16:00:00+08:00",
-          "total_records": 60393
+          "last_fetch_time": "2026-12-06T11:03:50.065773+08:00",
+          "last_data_time": "2026-12-04T16:08:00+08:00",
+          "total_records": 60394
         },
         "5m": {
           "last_fetch_time": "2026-12-05T11:27:39.626962+08:00",
@@ -125,9 +125,9 @@
         }
       },
       "period_count": 6,
-      "total_records": 92453,
-      "latest_fetch_time": "2026-12-05T11:27:55.423472+08:00",
-      "latest_data_time": "2026-12-04T16:05:00+08:00",
+      "total_records": 92454,
+      "latest_fetch_time": "2026-12-06T11:03:50.065773+08:00",
+      "latest_data_time": "2026-12-04T16:08:00+08:00",
       "status": "fresh"
     }
   ]
