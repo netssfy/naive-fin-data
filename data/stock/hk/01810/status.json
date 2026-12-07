@@ -4,9 +4,9 @@
   "type": "stock",
   "periods": {
     "1m": {
-      "last_fetch_time": "2026-12-06T11:03:50.065773+08:00",
-      "last_data_time": "2026-12-04T16:08:00+08:00",
-      "total_records": 60394
+      "last_fetch_time": "2026-12-07T11:06:22.098021+08:00",
+      "last_data_time": "2026-12-07T11:07:00+08:00",
+      "total_records": 60492
     },
     "5m": {
       "last_fetch_time": "2026-12-05T11:27:39.626962+08:00",
