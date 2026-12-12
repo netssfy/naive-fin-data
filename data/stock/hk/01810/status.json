@@ -4,14 +4,14 @@
   "type": "stock",
   "periods": {
     "1m": {
-      "last_fetch_time": "2026-12-11T19:27:01.808223+08:00",
-      "last_data_time": "2026-12-11T11:27:00+08:00",
-      "total_records": 61836
+      "last_fetch_time": "2026-12-12T19:45:09.228261+08:00",
+      "last_data_time": "2026-12-11T16:08:00+08:00",
+      "total_records": 62049
     },
     "5m": {
-      "last_fetch_time": "2026-12-11T19:27:08.656078+08:00",
-      "last_data_time": "2026-12-11T16:00:00+08:00",
-      "total_records": 15964
+      "last_fetch_time": "2026-12-12T19:45:15.004259+08:00",
+      "last_data_time": "2026-12-11T16:05:00+08:00",
+      "total_records": 15965
     },
     "15m": {
       "last_fetch_time": "2026-12-11T19:27:17.460912+08:00",
