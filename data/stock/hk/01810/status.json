@@ -9,9 +9,9 @@
       "total_records": 63704
     },
     "5m": {
-      "last_fetch_time": "2026-12-19T09:03:52.863642+08:00",
-      "last_data_time": "2026-12-18T16:00:00+08:00",
-      "total_records": 16299
+      "last_fetch_time": "2026-12-20T08:34:40.813002+08:00",
+      "last_data_time": "2026-12-18T16:05:00+08:00",
+      "total_records": 16300
     },
     "15m": {
       "last_fetch_time": "2026-12-19T09:03:57.876043+08:00",
