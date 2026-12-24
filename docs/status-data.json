@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:00:15.360167+08:00",
+  "generated_at": "2026-12-24T10:19:37.401076+08:00",
   "items": [
     {
       "type": "stock",
@@ -8,40 +8,40 @@
       "name": "京东方Ａ",
       "periods": {
         "1m": {
-          "last_fetch_time": "2026-12-23T09:59:45.476679+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 56610
+          "last_fetch_time": "2026-12-24T10:18:55.852775+08:00",
+          "last_data_time": "2026-12-23T14:59:00+08:00",
+          "total_records": 56909
         },
         "5m": {
-          "last_fetch_time": "2026-12-23T09:59:47.304825+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 15010
+          "last_fetch_time": "2026-12-24T10:18:58.471788+08:00",
+          "last_data_time": "2026-12-23T14:55:00+08:00",
+          "total_records": 15069
         },
         "15m": {
-          "last_fetch_time": "2026-12-23T09:59:49.114147+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 4908
+          "last_fetch_time": "2026-12-24T10:19:01.135567+08:00",
+          "last_data_time": "2026-12-23T14:45:00+08:00",
+          "total_records": 4927
         },
         "30m": {
-          "last_fetch_time": "2026-12-23T09:59:50.699735+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 2490
+          "last_fetch_time": "2026-12-24T10:19:05.736243+08:00",
+          "last_data_time": "2026-12-23T14:30:00+08:00",
+          "total_records": 2499
         },
         "60m": {
-          "last_fetch_time": "2026-12-23T09:59:52.268784+08:00",
-          "last_data_time": "2026-12-22T15:00:00+08:00",
-          "total_records": 5401
+          "last_fetch_time": "2026-12-24T10:19:08.400991+08:00",
+          "last_data_time": "2026-12-23T14:30:00+08:00",
+          "total_records": 5407
         },
         "1d": {
-          "last_fetch_time": "2026-12-23T09:59:53.971019+08:00",
-          "last_data_time": "2026-12-22T00:00:00+08:00",
-          "total_records": 6391
+          "last_fetch_time": "2026-12-24T10:19:09.520845+08:00",
+          "last_data_time": "2026-12-23T00:00:00+08:00",
+          "total_records": 6392
         }
       },
       "period_count": 6,
-      "total_records": 90810,
-      "latest_fetch_time": "2026-12-23T09:59:53.971019+08:00",
-      "latest_data_time": "2026-12-23T10:00:00+08:00",
+      "total_records": 91203,
+      "latest_fetch_time": "2026-12-24T10:19:09.520845+08:00",
+      "latest_data_time": "2026-12-23T14:59:00+08:00",
       "status": "fresh"
     },
     {
@@ -51,40 +51,40 @@
       "name": "腾讯控股",
       "periods": {
         "1m": {
-          "last_fetch_time": "2026-12-23T09:59:57.776922+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 64399
+          "last_fetch_time": "2026-12-24T10:19:15.239416+08:00",
+          "last_data_time": "2026-12-23T16:08:00+08:00",
+          "total_records": 64699
         },
         "5m": {
-          "last_fetch_time": "2026-12-23T10:00:01.311879+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 16443
+          "last_fetch_time": "2026-12-24T10:19:18.834170+08:00",
+          "last_data_time": "2026-12-24T10:20:00+08:00",
+          "total_records": 16513
         },
         "15m": {
-          "last_fetch_time": "2026-12-23T10:00:04.840322+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 5608
+          "last_fetch_time": "2026-12-24T10:19:22.208780+08:00",
+          "last_data_time": "2026-12-24T10:15:00+08:00",
+          "total_records": 5631
         },
         "30m": {
-          "last_fetch_time": "2026-12-23T10:00:07.978065+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 2917
+          "last_fetch_time": "2026-12-24T10:19:28.180467+08:00",
+          "last_data_time": "2026-12-24T10:00:00+08:00",
+          "total_records": 2928
         },
         "60m": {
-          "last_fetch_time": "2026-12-23T10:00:12.478573+08:00",
-          "last_data_time": "2026-12-22T16:00:00+08:00",
-          "total_records": 6354
+          "last_fetch_time": "2026-12-24T10:19:34.983415+08:00",
+          "last_data_time": "2026-12-23T16:00:00+08:00",
+          "total_records": 6360
         },
         "1d": {
-          "last_fetch_time": "2026-12-23T10:00:15.209356+08:00",
-          "last_data_time": "2026-12-22T00:00:00+08:00",
-          "total_records": 5562
+          "last_fetch_time": "2026-12-24T10:19:37.225684+08:00",
+          "last_data_time": "2026-12-23T00:00:00+08:00",
+          "total_records": 5563
         }
       },
       "period_count": 6,
-      "total_records": 101283,
-      "latest_fetch_time": "2026-12-23T10:00:15.209356+08:00",
-      "latest_data_time": "2026-12-23T10:00:00+08:00",
+      "total_records": 101694,
+      "latest_fetch_time": "2026-12-24T10:19:37.225684+08:00",
+      "latest_data_time": "2026-12-24T10:20:00+08:00",
       "status": "fresh"
     },
     {
@@ -94,40 +94,40 @@
       "name": "小米集团－Ｗ",
       "periods": {
         "1m": {
-          "last_fetch_time": "2026-12-23T09:59:55.987708+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 64397
+          "last_fetch_time": "2026-12-24T10:19:12.462205+08:00",
+          "last_data_time": "2026-12-23T16:08:00+08:00",
+          "total_records": 64697
         },
         "5m": {
-          "last_fetch_time": "2026-12-23T09:59:59.587836+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 16439
+          "last_fetch_time": "2026-12-24T10:19:17.053814+08:00",
+          "last_data_time": "2026-12-24T10:20:00+08:00",
+          "total_records": 16509
         },
         "15m": {
-          "last_fetch_time": "2026-12-23T10:00:03.089745+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 5593
+          "last_fetch_time": "2026-12-24T10:19:20.514246+08:00",
+          "last_data_time": "2026-12-24T10:15:00+08:00",
+          "total_records": 5616
         },
         "30m": {
-          "last_fetch_time": "2026-12-23T10:00:06.342072+08:00",
-          "last_data_time": "2026-12-23T10:00:00+08:00",
-          "total_records": 2908
+          "last_fetch_time": "2026-12-24T10:19:25.917787+08:00",
+          "last_data_time": "2026-12-23T16:00:00+08:00",
+          "total_records": 2918
         },
         "60m": {
-          "last_fetch_time": "2026-12-23T10:00:10.272171+08:00",
-          "last_data_time": "2026-12-22T16:00:00+08:00",
-          "total_records": 6354
+          "last_fetch_time": "2026-12-24T10:19:33.266492+08:00",
+          "last_data_time": "2026-12-23T15:30:00+08:00",
+          "total_records": 6361
         },
         "1d": {
-          "last_fetch_time": "2026-12-23T10:00:13.877068+08:00",
-          "last_data_time": "2026-12-22T00:00:00+08:00",
-          "total_records": 2084
+          "last_fetch_time": "2026-12-24T10:19:36.097928+08:00",
+          "last_data_time": "2026-12-23T00:00:00+08:00",
+          "total_records": 2085
         }
       },
       "period_count": 6,
-      "total_records": 97775,
-      "latest_fetch_time": "2026-12-23T10:00:13.877068+08:00",
-      "latest_data_time": "2026-12-23T10:00:00+08:00",
+      "total_records": 98186,
+      "latest_fetch_time": "2026-12-24T10:19:36.097928+08:00",
+      "latest_data_time": "2026-12-24T10:20:00+08:00",
       "status": "fresh"
     }
   ]
