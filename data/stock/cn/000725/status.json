@@ -4,34 +4,34 @@
   "type": "stock",
   "periods": {
     "1m": {
-      "last_fetch_time": "2026-12-25T10:14:39.498367+08:00",
-      "last_data_time": "2026-12-25T10:15:00+08:00",
-      "total_records": 57197
+      "last_fetch_time": "2026-12-26T10:05:13.587770+08:00",
+      "last_data_time": "2026-12-25T15:00:00+08:00",
+      "total_records": 57392
     },
     "5m": {
-      "last_fetch_time": "2026-12-25T10:14:40.941892+08:00",
-      "last_data_time": "2026-12-25T10:15:00+08:00",
-      "total_records": 15127
+      "last_fetch_time": "2026-12-26T10:05:15.505374+08:00",
+      "last_data_time": "2026-12-25T15:00:00+08:00",
+      "total_records": 15166
     },
     "15m": {
-      "last_fetch_time": "2026-12-25T10:14:42.993198+08:00",
-      "last_data_time": "2026-12-24T14:45:00+08:00",
-      "total_records": 4949
+      "last_fetch_time": "2026-12-26T10:05:17.535603+08:00",
+      "last_data_time": "2026-12-25T15:00:00+08:00",
+      "total_records": 4966
     },
     "30m": {
-      "last_fetch_time": "2026-12-25T10:14:45.696379+08:00",
-      "last_data_time": "2026-12-24T14:30:00+08:00",
-      "total_records": 2510
+      "last_fetch_time": "2026-12-26T10:05:21.171939+08:00",
+      "last_data_time": "2026-12-25T14:30:00+08:00",
+      "total_records": 2521
     },
     "60m": {
-      "last_fetch_time": "2026-12-25T10:14:48.307777+08:00",
-      "last_data_time": "2026-12-24T14:30:00+08:00",
-      "total_records": 5413
+      "last_fetch_time": "2026-12-26T10:05:23.913981+08:00",
+      "last_data_time": "2026-12-25T15:00:00+08:00",
+      "total_records": 5418
     },
     "1d": {
-      "last_fetch_time": "2026-12-25T10:14:49.189776+08:00",
-      "last_data_time": "2026-12-24T00:00:00+08:00",
-      "total_records": 6393
+      "last_fetch_time": "2026-12-26T10:05:24.909255+08:00",
+      "last_data_time": "2026-12-25T00:00:00+08:00",
+      "total_records": 6394
     }
   }
 }
