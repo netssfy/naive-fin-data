@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:17:19.483470+08:00",
+  "generated_at": "2026-12-28T09:58:58.704782+08:00",
   "items": [
     {
       "type": "stock",
@@ -18,9 +18,9 @@
           "total_records": 15166
         },
         "15m": {
-          "last_fetch_time": "2026-12-26T10:05:17.535603+08:00",
-          "last_data_time": "2026-12-25T15:00:00+08:00",
-          "total_records": 4966
+          "last_fetch_time": "2026-12-28T09:58:33.277122+08:00",
+          "last_data_time": "2026-12-28T09:45:00+08:00",
+          "total_records": 4967
         },
         "30m": {
           "last_fetch_time": "2026-12-27T09:16:47.032600+08:00",
@@ -39,9 +39,9 @@
         }
       },
       "period_count": 6,
-      "total_records": 91858,
-      "latest_fetch_time": "2026-12-27T09:16:47.032600+08:00",
-      "latest_data_time": "2026-12-25T15:00:00+08:00",
+      "total_records": 91859,
+      "latest_fetch_time": "2026-12-28T09:58:33.277122+08:00",
+      "latest_data_time": "2026-12-28T09:45:00+08:00",
       "status": "fresh"
     },
     {
@@ -56,14 +56,14 @@
           "total_records": 64849
         },
         "5m": {
-          "last_fetch_time": "2026-12-25T10:14:58.505383+08:00",
-          "last_data_time": "2026-12-24T11:55:00+08:00",
-          "total_records": 16532
+          "last_fetch_time": "2026-12-28T09:58:44.848758+08:00",
+          "last_data_time": "2026-12-28T09:55:00+08:00",
+          "total_records": 16538
         },
         "15m": {
-          "last_fetch_time": "2026-12-25T10:15:02.615022+08:00",
-          "last_data_time": "2026-12-24T12:00:00+08:00",
-          "total_records": 5638
+          "last_fetch_time": "2026-12-28T09:58:48.322065+08:00",
+          "last_data_time": "2026-12-28T09:45:00+08:00",
+          "total_records": 5639
         },
         "30m": {
           "last_fetch_time": "2026-12-25T10:15:06.796681+08:00",
@@ -82,10 +82,10 @@
         }
       },
       "period_count": 6,
-      "total_records": 101877,
-      "latest_fetch_time": "2026-12-25T10:15:11.919349+08:00",
-      "latest_data_time": "2026-12-24T12:00:00+08:00",
-      "status": "stale"
+      "total_records": 101884,
+      "latest_fetch_time": "2026-12-28T09:58:48.322065+08:00",
+      "latest_data_time": "2026-12-28T09:55:00+08:00",
+      "status": "fresh"
     },
     {
       "type": "stock",
